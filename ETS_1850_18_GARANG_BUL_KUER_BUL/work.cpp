@@ -4,7 +4,7 @@
 #include<string>
 using namespace std;
 
-/*int main() {
+int main() {
     const int ROWS = 3;
     const int COLS = 4;
     int prices[ROWS][COLS] = { 1, 2, 3, 4,5, 6, 7, 8,9, 10, 11, 12};
