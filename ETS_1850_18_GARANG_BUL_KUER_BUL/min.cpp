@@ -11,7 +11,7 @@ int main ()
 {
   cout << " Yesterday was " << days(Wednesday) << endl;
 }
- /*void play_game()
+ void play_game()
 {  
     int random = rand () % 251;
     cout << random << endl;
@@ -38,16 +38,16 @@ int choice;
     while(choice !=0);
 }
     
-*/
+
     
-    /*
+    
     int answer = 20;
     int guess;
     cout << "Guess the number:";
     cin >> guess;
     
     guess == answer ? cout <<"Good job\n" : cout << "Bad job\n";
-    */
+    
    
    
  
@@ -55,7 +55,7 @@ int choice;
 
     
 
-    /*std::string sentence = " Hello my name is Garang";
+    std::string sentence = " Hello my name is Garang";
     for( int i = 0; i < sentence.size(); i++)
     {
         cout << sentence[i] << endl;
@@ -64,17 +64,17 @@ int choice;
          cout << "found 'o!'" << endl;
          break;   
     }
-}*/
-    /*std::string password = "Garang";
+}
+    std::string password = "Garang";
     std::string guess;
      do
       { cout << "Guess the password:";
         cin >> guess;
 
 
-} while(guess !=password);*/
+} while(guess !=password);
     
-    /*int factorial = 5 ;//5*4*3*2*1 
+    int factorial = 5 ;//5*4*3*2*1 
     int i = factorial- 1;
     while ( i > 1)
      {
@@ -82,13 +82,13 @@ int choice;
     i--;
     cout << factorial << endl;
     }
-    */
     
-    /*int factorial = 5;
+    
+    int factorial = 5;
     for (int i = factorial - 1; i > 0; i--)
     
     {
       factorial = factorial * i;
     }
    cout << "Factorial:" << factorial << endl;
-    return 0;*/
+    return 0;
